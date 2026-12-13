@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="Riazul - CS Undergraduate and Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#1b1442"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="0.5" stop-color="#a371f7"/>
+      <stop offset="1" stop-color="#f778ba"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="1 0" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#a371f7"/>
+      <stop offset="1" stop-color="#f778ba" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="38"/>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+    </pattern>
+    <clipPath id="typeClip">
+      <rect x="60" y="140" height="44" width="760">
+        <animate attributeName="width" values="0;760;760;0" keyTimes="0;0.45;0.88;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style>
+    .hello { font: 600 20px 'Segoe UI', system-ui, -apple-system, sans-serif; fill: #8b949e; }
+    .name  { font: 800 74px 'Segoe UI', system-ui, -apple-system, sans-serif; fill: url(#name); }
+    .type  { font: 500 23px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #c9d1d9; }
+    .tag   { font: 700 12px 'SFMono-Regular', Consolas, monospace; fill: #8b949e; letter-spacing: 3px; }
+    .code  { font: 800 64px 'SFMono-Regular', Consolas, monospace; fill: #58a6ff; }
+    .float { animation: float 5s ease-in-out infinite; }
+    .spin  { transform-origin: 850px 120px; animation: spin 24s linear infinite; }
+    .spin2 { transform-origin: 850px 120px; animation: spin 36s linear infinite reverse; }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    @keyframes spin  { to { transform: rotate(360deg); } }
+  </style>
+
+  <!-- background -->
+  <rect width="1000" height="260" rx="18" fill="url(#bg)"/>
+  <rect width="1000" height="260" rx="18" fill="url(#grid)"/>
+
+  <!-- floating glow orbs -->
+  <circle cx="180" cy="70" r="90" fill="#58a6ff" opacity="0.28" filter="url(#blur)">
+    <animate attributeName="cx" values="180;340;180" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="70;120;70" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="780" cy="190" r="100" fill="#a371f7" opacity="0.30" filter="url(#blur)">
+    <animate attributeName="cx" values="780;640;780" dur="13s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="190;120;190" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="520" cy="230" r="70" fill="#f778ba" opacity="0.18" filter="url(#blur)">
+    <animate attributeName="cx" values="520;600;520" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- text -->
+  <text x="62" y="62" class="hello">Hey there, I'm</text>
+  <text x="58" y="128" class="name">Riazul</text>
+
+  <g clip-path="url(#typeClip)">
+    <text x="62" y="170" class="type">CS Undergraduate @ UIU  •  Flutter &amp; Web Dev</text>
+  </g>
+  <rect x="62" y="150" width="3" height="26" rx="1.5" fill="#58a6ff">
+    <animate attributeName="x" values="62;822;822;62" keyTimes="0;0.45;0.88;1" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="62" y="222" class="tag">DART  ·  FLUTTER  ·  JAVASCRIPT  ·  PHP</text>
+
+  <!-- right side emblem -->
+  <g>
+    <circle cx="850" cy="120" r="84" fill="none" stroke="#58a6ff" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="6 14" class="spin"/>
+    <circle cx="850" cy="120" r="62" fill="none" stroke="#a371f7" stroke-opacity="0.6" stroke-width="2" stroke-dasharray="40 18" class="spin2"/>
+    <g class="float">
+      <text x="850" y="140" text-anchor="middle" class="code">&lt;/&gt;</text>
+    </g>
+  </g>
+
+  <!-- bottom accent line -->
+  <rect x="0" y="252" width="1000" height="4" fill="url(#line)">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="4s" repeatCount="indefinite"/>
+  </rect>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="330" viewBox="0 0 800 330" role="img" aria-label="GitHub overview for MIR-RIAZUL">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b3a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#a371f7"/>
+    </linearGradient>
+    <clipPath id="barClip"><rect x="32" y="206" height="14" width="736" rx="7">
+      <animate attributeName="width" from="0" to="736" dur="1.6s" begin="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+    </rect></clipPath>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    .title { font-size: 20px; font-weight: 700; fill: #e6edf3; }
+    .sub   { font-size: 12px; fill: #8b949e; }
+    .val   { font-size: 30px; font-weight: 800; fill: url(#accent); }
+    .lbl   { font-size: 12px; fill: #8b949e; letter-spacing: 1px; text-transform: uppercase; }
+    .leg   { font-size: 13px; fill: #c9d1d9; }
+    .pct   { font-size: 13px; fill: #8b949e; }
+    .tile  { animation: rise .7s ease-out both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  </style>
+  <rect width="800" height="330" rx="16" fill="url(#bg)" stroke="#30363d"/>
+  <text x="32" y="46" class="title">GitHub Overview</text>
+  <text x="768" y="46" class="sub" text-anchor="end">@MIR-RIAZUL</text>
+  <g class="tile" style="animation-delay:0.00s">
+    <rect x="32" y="68" width="172" height="92" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="50" y="114" class="val">77</text>
+    <text x="50" y="140" class="lbl">Repositories</text>
+  </g>
+  <g class="tile" style="animation-delay:0.12s">
+    <rect x="220" y="68" width="172" height="92" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="238" y="114" class="val">6</text>
+    <text x="238" y="140" class="lbl">Stars earned</text>
+  </g>
+  <g class="tile" style="animation-delay:0.24s">
+    <rect x="408" y="68" width="172" height="92" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="426" y="114" class="val">5</text>
+    <text x="426" y="140" class="lbl">Followers</text>
+  </g>
+  <g class="tile" style="animation-delay:0.36s">
+    <rect x="596" y="68" width="172" height="92" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="614" y="114" class="val">3</text>
+    <text x="614" y="140" class="lbl">Following</text>
+  </g>
+  <text x="32" y="192" class="title" style="font-size:16px">Top languages</text>
+  <g clip-path="url(#barClip)">
+    <rect x="32" y="206" width="736" height="14" rx="7" fill="#ffffff" fill-opacity="0.06"/>
+    <rect x="32.0" y="206" width="245.3" height="14" fill="#00B4AB"/>
+    <rect x="277.3" y="206" width="245.3" height="14" fill="#f1e05a"/>
+    <rect x="522.7" y="206" width="122.7" height="14" fill="#8892BF"/>
+    <rect x="645.3" y="206" width="122.7" height="14" fill="#e34c26"/>
+  </g>
+  <g class="tile" style="animation-delay:0.60s">
+    <circle cx="38" cy="248" r="6" fill="#00B4AB"/>
+    <text x="52" y="252" class="leg">Dart</text>
+    <text x="232" y="252" class="pct" text-anchor="end">33.3%</text>
+  </g>
+  <g class="tile" style="animation-delay:0.70s">
+    <circle cx="288" cy="248" r="6" fill="#f1e05a"/>
+    <text x="302" y="252" class="leg">JavaScript</text>
+    <text x="482" y="252" class="pct" text-anchor="end">33.3%</text>
+  </g>
+  <g class="tile" style="animation-delay:0.80s">
+    <circle cx="538" cy="248" r="6" fill="#8892BF"/>
+    <text x="552" y="252" class="leg">PHP</text>
+    <text x="732" y="252" class="pct" text-anchor="end">16.7%</text>
+  </g>
+  <g class="tile" style="animation-delay:0.90s">
+    <circle cx="38" cy="276" r="6" fill="#e34c26"/>
+    <text x="52" y="280" class="leg">HTML</text>
+    <text x="232" y="280" class="pct" text-anchor="end">16.7%</text>
+  </g>
+  <text x="768" y="314" class="sub" text-anchor="end">Auto-updated 13 Dec 2026 20:47 UTC</text>
+</svg>
