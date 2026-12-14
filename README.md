@@ -46,7 +46,7 @@
 <!--REPOS:START-->
 | Project | What it is | Stack | ⭐ |
 | :-- | :-- | :-- | --: |
-| [**ig-reels-autoscroll**](https://github.com/MIR-RIAZUL/ig-reels-autoscroll) | Chrome extension that automatically scrolls Instagram Reels, skips ads, counts watched Reels, and enforces a watch limit. | JavaScript | 0 |
+| [**instagram-reels-autoscroll**](https://github.com/MIR-RIAZUL/instagram-reels-autoscroll) | Chrome extension that automatically scrolls Instagram Reels, skips ads, counts watched Reels, and enforces a watch limit. | JavaScript | 0 |
 | [**Privacy-Policy-URL**](https://github.com/MIR-RIAZUL/Privacy-Policy-URL) | This repo for generating public usable link for multiple purpose | — | 0 |
 | [**SnapVault**](https://github.com/MIR-RIAZUL/SnapVault) | — | TypeScript | 0 |
 | [**dhaka-traffic-simulator**](https://github.com/MIR-RIAZUL/dhaka-traffic-simulator) | — | Java | 1 |
