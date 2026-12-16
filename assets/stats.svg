@@ -26,7 +26,7 @@
   <text x="768" y="46" class="sub" text-anchor="end">@MIR-RIAZUL</text>
   <g class="tile" style="animation-delay:0.00s">
     <rect x="32" y="68" width="172" height="92" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
-    <text x="50" y="114" class="val">69</text>
+    <text x="50" y="114" class="val">70</text>
     <text x="50" y="140" class="lbl">Repositories</text>
   </g>
   <g class="tile" style="animation-delay:0.12s">
@@ -47,42 +47,42 @@
   <text x="32" y="192" class="title" style="font-size:16px">Top languages</text>
   <g clip-path="url(#barClip)">
     <rect x="32" y="206" width="736" height="14" rx="7" fill="#ffffff" fill-opacity="0.06"/>
-    <rect x="32.0" y="206" width="294.4" height="14" fill="#f34b7d"/>
-    <rect x="326.4" y="206" width="184.0" height="14" fill="#00B4AB"/>
-    <rect x="510.4" y="206" width="61.3" height="14" fill="#e34c26"/>
-    <rect x="571.7" y="206" width="36.8" height="14" fill="#8957e5"/>
-    <rect x="608.5" y="206" width="36.8" height="14" fill="#f1e05a"/>
-    <rect x="645.3" y="206" width="36.8" height="14" fill="#3178c6"/>
+    <rect x="32.0" y="206" width="289.6" height="14" fill="#f34b7d"/>
+    <rect x="321.6" y="206" width="181.0" height="14" fill="#00B4AB"/>
+    <rect x="502.6" y="206" width="60.3" height="14" fill="#e34c26"/>
+    <rect x="562.9" y="206" width="48.3" height="14" fill="#3178c6"/>
+    <rect x="611.1" y="206" width="36.2" height="14" fill="#8957e5"/>
+    <rect x="647.3" y="206" width="36.2" height="14" fill="#f1e05a"/>
   </g>
   <g class="tile" style="animation-delay:0.60s">
     <circle cx="38" cy="248" r="6" fill="#f34b7d"/>
     <text x="52" y="252" class="leg">C++</text>
-    <text x="232" y="252" class="pct" text-anchor="end">40.0%</text>
+    <text x="232" y="252" class="pct" text-anchor="end">39.3%</text>
   </g>
   <g class="tile" style="animation-delay:0.70s">
     <circle cx="288" cy="248" r="6" fill="#00B4AB"/>
     <text x="302" y="252" class="leg">Dart</text>
-    <text x="482" y="252" class="pct" text-anchor="end">25.0%</text>
+    <text x="482" y="252" class="pct" text-anchor="end">24.6%</text>
   </g>
   <g class="tile" style="animation-delay:0.80s">
     <circle cx="538" cy="248" r="6" fill="#e34c26"/>
     <text x="552" y="252" class="leg">HTML</text>
-    <text x="732" y="252" class="pct" text-anchor="end">8.3%</text>
+    <text x="732" y="252" class="pct" text-anchor="end">8.2%</text>
   </g>
   <g class="tile" style="animation-delay:0.90s">
-    <circle cx="38" cy="276" r="6" fill="#8957e5"/>
-    <text x="52" y="280" class="leg">CSS</text>
-    <text x="232" y="280" class="pct" text-anchor="end">5.0%</text>
+    <circle cx="38" cy="276" r="6" fill="#3178c6"/>
+    <text x="52" y="280" class="leg">TypeScript</text>
+    <text x="232" y="280" class="pct" text-anchor="end">6.6%</text>
   </g>
   <g class="tile" style="animation-delay:1.00s">
-    <circle cx="288" cy="276" r="6" fill="#f1e05a"/>
-    <text x="302" y="280" class="leg">JavaScript</text>
-    <text x="482" y="280" class="pct" text-anchor="end">5.0%</text>
+    <circle cx="288" cy="276" r="6" fill="#8957e5"/>
+    <text x="302" y="280" class="leg">CSS</text>
+    <text x="482" y="280" class="pct" text-anchor="end">4.9%</text>
   </g>
   <g class="tile" style="animation-delay:1.10s">
-    <circle cx="538" cy="276" r="6" fill="#3178c6"/>
-    <text x="552" y="280" class="leg">TypeScript</text>
-    <text x="732" y="280" class="pct" text-anchor="end">5.0%</text>
+    <circle cx="538" cy="276" r="6" fill="#f1e05a"/>
+    <text x="552" y="280" class="leg">JavaScript</text>
+    <text x="732" y="280" class="pct" text-anchor="end">4.9%</text>
   </g>
-  <text x="768" y="314" class="sub" text-anchor="end">Auto-updated 16 Dec 2026 11:26 UTC</text>
+  <text x="768" y="314" class="sub" text-anchor="end">Auto-updated 16 Dec 2026 20:54 UTC</text>
 </svg>
