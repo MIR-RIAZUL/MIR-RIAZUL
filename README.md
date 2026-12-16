@@ -46,12 +46,12 @@
 <!--REPOS:START-->
 | Project | What it is | Stack | ⭐ |
 | :-- | :-- | :-- | --: |
+| [**scam-detector-ai**](https://github.com/MIR-RIAZUL/scam-detector-ai) | Client-side AI Scam & Phishing Detector powered by PyTorch ONNX and ONNX Runtime Web | CSS | 0 |
 | [**instagram-reels-autoscroll**](https://github.com/MIR-RIAZUL/instagram-reels-autoscroll) | Chrome extension that automatically scrolls Instagram Reels, skips ads, counts watched Reels, and enforces a watch limit. | JavaScript | 0 |
 | [**Privacy-Policy-URL**](https://github.com/MIR-RIAZUL/Privacy-Policy-URL) | This repo for generating public usable link for multiple purpose | — | 0 |
 | [**SnapVault**](https://github.com/MIR-RIAZUL/SnapVault) | — | TypeScript | 0 |
 | [**dhaka-traffic-simulator**](https://github.com/MIR-RIAZUL/dhaka-traffic-simulator) | — | Java | 1 |
 | [**english-to-bangla-translator**](https://github.com/MIR-RIAZUL/english-to-bangla-translator) | — | JavaScript | 1 |
-| [**61223**](https://github.com/MIR-RIAZUL/61223) | Not FoR YoU BrOo.. | TypeScript | 0 |
 <!--REPOS:END-->
 
 ---
