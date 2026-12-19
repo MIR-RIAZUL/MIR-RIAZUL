@@ -46,7 +46,7 @@
 <!--REPOS:START-->
 | Project | What it is | Stack | ⭐ |
 | :-- | :-- | :-- | --: |
-| [**honeyShield**](https://github.com/MIR-RIAZUL/honeyShield) | Free, open-source Windows VPN client | — | 0 |
+| [**honeyShield**](https://github.com/MIR-RIAZUL/honeyShield) | Free, open-source Windows VPN client | Rust | 0 |
 | [**DeskGarden**](https://github.com/MIR-RIAZUL/DeskGarden) | A calm Windows desktop focus timer where a small illustrated garden grows while you work. Free forever, offline, local-only data. | TypeScript | 0 |
 | [**scam-detector-ai**](https://github.com/MIR-RIAZUL/scam-detector-ai) | Client-side AI Scam & Phishing Detector powered by PyTorch ONNX and ONNX Runtime Web | CSS | 0 |
 | [**instagram-reels-autoscroll**](https://github.com/MIR-RIAZUL/instagram-reels-autoscroll) | Chrome extension that automatically scrolls Instagram Reels, skips ads, counts watched Reels, and enforces a watch limit. | JavaScript | 0 |
